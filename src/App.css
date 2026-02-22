@@ -1,0 +1,185 @@
+/* ===== Premium Fonts ===== */
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600&family=Inter:wght@400;500;600&display=swap');
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* ===== Body ===== */
+body {
+  font-family: 'Inter', sans-serif;
+  background: radial-gradient(circle at top left, #1c1c1c, #0f0f0f 60%);
+  color: #eaeaea;
+}
+
+/* ===== Main Container (Top Aligned) ===== */
+.mylist {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 40px;
+
+  padding-top: 70px;
+  min-height: 100vh;
+}
+
+/* ===== Heading ===== */
+.mylist h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: 48px;
+  letter-spacing: 1px;
+
+  background: linear-gradient(90deg, #d4af37, #f5e6b3);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* ===== Form ===== */
+form {
+  display: flex;
+  gap: 15px;
+  width: 650px;
+
+  padding: 25px;
+  border-radius: 20px;
+
+  background: rgba(255, 255, 255, 0.04);
+  backdrop-filter: blur(20px);
+
+  border: 1px solid rgba(255, 255, 255, 0.08);
+
+  box-shadow:
+    0 8px 32px rgba(0, 0, 0, 0.6),
+    inset 0 0 20px rgba(255, 255, 255, 0.02);
+}
+
+/* ===== Input ===== */
+form input {
+  flex: 1;
+  padding: 16px 18px;
+
+  border-radius: 12px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  outline: none;
+
+  font-size: 16px;
+  background: #141414;
+  color: #ffffff;
+
+  transition: all 0.3s ease;
+}
+
+form input::placeholder {
+  color: #777;
+}
+
+form input:focus {
+  border: 1px solid #d4af37;
+  box-shadow: 0 0 10px rgba(212, 175, 55, 0.4);
+}
+
+/* ===== Button ===== */
+form button {
+  padding: 16px 30px;
+
+  border-radius: 12px;
+  border: none;
+  cursor: pointer;
+
+  font-size: 15px;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+
+  background: linear-gradient(135deg, #d4af37, #b8962e);
+  color: #111;
+
+  transition: all 0.3s ease;
+}
+
+form button:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 25px rgba(212, 175, 55, 0.4);
+}
+
+/* ===== Todo List ===== */
+ul {
+  list-style: none;
+  padding: 0;
+  width: 650px;
+}
+
+/* ===== Todo Item ===== */
+ul li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  padding: 16px 20px;
+  margin-bottom: 15px;
+
+  background: rgba(255, 255, 255, 0.04);
+  border-radius: 14px;
+
+  border: 1px solid rgba(255, 255, 255, 0.08);
+
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.5);
+
+  font-size: 16px;
+  letter-spacing: 0.5px;
+
+  transition: all 0.3s ease;
+}
+
+ul li:hover {
+  transform: translateY(-3px);
+  border: 1px solid rgba(212, 175, 55, 0.5);
+}
+
+/* ===== Delete Button ===== */
+ul li span {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  width: 28px;
+  height: 28px;
+
+  border-radius: 50%;
+  cursor: pointer;
+
+  font-size: 18px;
+  font-weight: bold;
+
+  background: rgba(212, 175, 55, 0.15);
+  color: #d4af37;
+
+  transition: all 0.3s ease;
+}
+
+ul li span:hover {
+  background: #d4af37;
+  color: #111;
+  box-shadow: 0 0 10px rgba(212, 175, 55, 0.6);
+}
+
+.completetodo {
+  color: red;
+  background-color: #0f0f0f;
+}
+
+.completetodo {
+  position: relative;
+}
+
+/* strike line */
+.completetodo::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 50px;   /* leave space for delete button */
+  top: 50%;
+  height: 2px;
+  background-color: red;
+}
